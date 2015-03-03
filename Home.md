@@ -1,0 +1,31 @@
+###TODO
+- KWallet support
+- Improve notifications
+
+
+###Ideas
+Adrian Schröter suggests
+- Monitoring status changes by calling "osc -d results -w". The HTTP call hungs until something happens. Then you would get the new status. 
+
+Note: The asterisk (*) can have two meanings in osc. Either it is the "dirty" flag, this means the server knows that the scheduler has to check the repository state again. For example when a source change happened, but the scheduler did not check the repository state yet. So the state may still be in succeeded/failed, but it is known that this is going to change.
+
+The other situation where osc prints the asterik is when the build has finished, but the repository is not yet published.
+When using --verbose switch you see a more detailed output here.
+This is the code in osc for this:
+
+            if res['dirty']:
+                waiting = True
+                if verbose:
+                    res['status'] = 'outdated (was: %s)' % res['status']
+                else:
+                    res['status'] += '*'
+            elif res['code'] in ('succeeded') and res['repostate'] != "published":
+                waiting = True
+                if verbose:
+                    res['status'] += '(unpublished)'
+                else:
+                    res['status'] += '*'
+
+- Adding builds to be monitored by dragging and dropping its OBS URL into Qactus.
+- Having special links on OBS that deliver some file with some specific mimetype so the desktop handler
+could deliver it to Qactus. This needs some more thinking about how to integrate it into current webui.
