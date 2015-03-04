@@ -29,3 +29,6 @@ This is the code in osc for this:
 - Adding builds to be monitored by dragging and dropping its OBS URL into Qactus.
 - Having special links on OBS that deliver some file with some specific mimetype so the desktop handler
 could deliver it to Qactus. This needs some more thinking about how to integrate it into current webui.
+
+Raymond Wooninck suggests:
+- being able to see  all requests open for a certain group.
