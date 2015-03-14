@@ -1,7 +1,8 @@
 ###TODO
-- KWallet support
 - Improve notifications
 
+####Done
+- KWallet support. It uses QtKeychain.
 
 ###Ideas
 Adrian Schröter suggests
