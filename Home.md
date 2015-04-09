@@ -1,5 +1,6 @@
 ###TODO
 - Improve notifications
+- Improve tray icon
 
 ####Done
 - KWallet support. It uses QtKeychain.
