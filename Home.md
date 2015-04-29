@@ -1,4 +1,5 @@
 ###TODO
+- Add diff to request state change dialog
 - Improve notifications
 - Improve tray icon
 
@@ -34,3 +35,4 @@ could deliver it to Qactus. This needs some more thinking about how to integrate
 
 Raymond Wooninck suggests:
 - being able to see  all requests open for a certain group.
+- add a review tab (comments + accept/decline buttons)
