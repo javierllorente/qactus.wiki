@@ -1,9 +1,9 @@
 ###TODO
-- Add diff to request state change dialog
-- Improve notifications
 - Improve tray icon
 
 ####Done
+- Add diff to request state change dialog
+- Improve notifications
 - KWallet support. It uses QtKeychain.
 
 ###Ideas
