@@ -1,4 +1,5 @@
 ###TODO
+- Clean duplicate code
 - Improve tray icon
 
 ####Done
