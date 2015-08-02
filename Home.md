@@ -1,4 +1,5 @@
 ###TODO
+- Add support for OBS instances other than openSUSE's (ie: PackMan)
 - Add proxy support
 - Clean duplicate code
 - Improve tray icon
