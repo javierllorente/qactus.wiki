@@ -1,4 +1,5 @@
 ###TODO
+- Add proxy support
 - Clean duplicate code
 - Improve tray icon
 
