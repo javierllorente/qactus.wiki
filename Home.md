@@ -1,5 +1,5 @@
 ###TODO
-- Add support for OBS instances other than openSUSE's (ie: PackMan)
+- Add dialog for adding OBS instances other than openSUSE's (ie: PackMan).
 - Clean duplicate code
 - Improve tray icon
 
