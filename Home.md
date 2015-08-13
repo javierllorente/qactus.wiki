@@ -1,11 +1,11 @@
 ###TODO
-- Improve memory consumption
 - Add support for OBS instances other than openSUSE's (ie: PackMan)
-- Add proxy support
 - Clean duplicate code
 - Improve tray icon
 
 ####Done
+- Improve memory consumption
+- Add proxy support
 - Add diff to request state change dialog
 - Improve notifications
 - KWallet support. It uses QtKeychain.
