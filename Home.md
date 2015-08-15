@@ -1,11 +1,11 @@
 ###TODO
-- Support self-signed certificates
-- Show dialog with SSL error
-- Add dialog for adding OBS instances other than openSUSE's (ie: PackMan).
 - Clean duplicate code
 - Improve tray icon
 
 ####Done
+- Support self-signed certificates
+- Show dialog with SSL error
+- Add dialog for adding OBS instances other than openSUSE's (ie: PackMan).
 - Improve memory consumption
 - Add proxy support
 - Add diff to request state change dialog
