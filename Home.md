@@ -1,4 +1,5 @@
 ###TODO
+- Fix: there are two tray menu entries for "Quit" on Plasma 5. 
 - Clean duplicate code
 - Improve tray icon
 
