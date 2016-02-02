@@ -2,7 +2,7 @@
   * Known issues for v0.7.0: 
 * if an OBS instance doesn't require authentication (except for sr actions), any username/password will be accepted. When trying to do any sr action, he or she will be prompted for giving the right credentials.
 
-- There are two tray menu entries for "Quit" on Plasma 5. 
+- Make Qactus a complete OBS client (ie: new features like creating projects/packages and so on)
 - Clean duplicate code
 - Improve tray icon
 
