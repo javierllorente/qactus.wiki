@@ -1,10 +1,13 @@
 ###TODO
-  * Known issues for v0.7.0: 
-* if an OBS instance doesn't require authentication (except for sr actions), any username/password will be accepted. When trying to do any sr action, he or she will be prompted for giving the right credentials.
+ * WIP:
+   * Make Qactus a complete OBS client (ie: new features like creating projects/packages and so on)
 
-- Make Qactus a complete OBS client (ie: new features like creating projects/packages and so on)
-- Clean duplicate code
-- Improve tray icon
+  * Known issues for v0.7.0: 
+    * if an OBS instance doesn't require authentication (except for sr actions), any username/password will be accepted. When trying to do any sr action, he or she will be prompted for giving the right credentials.
+
+  * All versions
+    * Clean duplicate code
+    * Improve tray icon
 
 ####Done
 - Support self-signed certificates
