@@ -6,7 +6,9 @@
     * if an OBS instance doesn't require authentication (except for sr actions), any username/password will be accepted. When trying to do any sr action, he or she will be prompted for giving the right credentials.
 
   * All versions
-    * Clean duplicate code
+    * Clean duplicate code 
+      * someSelectionModel->selectedIndexes()
+      * OBSPackage vs OBSStatus
     * Improve tray icon
 
 ####Done
