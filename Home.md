@@ -13,7 +13,8 @@
     * Clean duplicate code 
       * someSelectionModel->selectedIndexes()
       * OBSPackage vs OBSStatus
-    * Improve tray icon
+    * Improve tray icon (show notifications on branching/copying/deleting)
+    * Go to home project feature
 
 ####Done
 - Support self-signed certificates
