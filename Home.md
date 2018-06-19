@@ -15,7 +15,8 @@
       * OBSPackage vs OBSStatus
       * getBuildResults() MainWindow vs RequestStateEditor
     * Fix MainWindow::insertResult()
-    * Improve tray icon (show notifications on branching/copying/deleting)
+    * Improve tray icon (show notifications on creating/branching/copying/deleting)
+    * Refresh project/package list on creation of project/package
     * Go to home project feature
 
 ####Done
