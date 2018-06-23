@@ -12,7 +12,7 @@
   * All versions
     * Clean duplicate code 
       * someSelectionModel->selectedIndexes()
-      * OBSPackage vs OBSStatus
+      * OBSPackage vs OBSStatus [done]
       * getBuildResults() MainWindow vs RequestStateEditor
     * Fix MainWindow::insertResult()
     * Improve tray icon (show notifications on creating/branching/copying/deleting)
