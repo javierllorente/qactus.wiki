@@ -18,6 +18,7 @@
     * Improve tray icon (show notifications on creating/branching/copying/deleting)
     * Refresh project/package list on creation of project/package
     * Go to home project feature
+    * Implement watchlist? Can be obtained with GET /person/<userid>
 
 ####Done
 - Support self-signed certificates
