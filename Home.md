@@ -11,6 +11,7 @@
 
   * All versions
     * Implement a plasmoid
+    * Enable forwarding SR (Request State Editor)
     * Clean duplicate code 
       * someSelectionModel->selectedIndexes()
       * OBSPackage vs OBSStatus [done]
