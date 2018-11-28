@@ -18,7 +18,6 @@
       * OBSPackage vs OBSStatus [done]
       * getBuildResults() MainWindow vs RequestStateEditor
     * Fix MainWindow::insertResult()
-    * Improve tray icon (show notifications on creating/branching/copying/deleting)
     * Refresh project/package list on creation of project/package
     * Implement watchlist? Can be obtained with GET /person/<userid>
 
