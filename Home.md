@@ -20,10 +20,11 @@
     * Fix MainWindow::insertResult()
     * Improve tray icon (show notifications on creating/branching/copying/deleting)
     * Refresh project/package list on creation of project/package
-    * Go to home project feature
     * Implement watchlist? Can be obtained with GET /person/<userid>
 
 ####Done
+- Improve tray icon (show notifications on creating/branching/copying/deleting)
+- Go to home project feature
 - Support self-signed certificates
 - Show dialog with SSL error
 - Add dialog for adding OBS instances other than openSUSE's (ie: PackMan).
@@ -56,10 +57,10 @@ This is the code in osc for this:
                 else:
                     res['status'] += '*'
 
-- Adding builds to be monitored by dragging and dropping its OBS URL into Qactus.
+- Adding builds to be monitored by dragging and dropping its OBS URL into Qactus. [done]
 - Having special links on OBS that deliver some file with some specific mimetype so the desktop handler
 could deliver it to Qactus. This needs some more thinking about how to integrate it into current webui.
 
 Raymond Wooninck suggests:
 - being able to see  all requests open for a certain group.
-- add a review tab (comments + accept/decline buttons)
+- add a review tab (comments + accept/decline buttons) [done]
