@@ -1,5 +1,5 @@
 ###TODO
- *New features:
+ * New features:
     * Implement search in build log viewer
     * Fix upload of multiple files
     * Implement drag and drop of file out of Qactus (download file)
