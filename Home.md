@@ -1,6 +1,7 @@
 ###TODO
  * New features:
-    * Implement search in build log viewer
+    * Implement search in the build log viewer
+    * Implement auto refresh in the build log viewer
     * Fix upload of multiple files
     * Implement drag and drop of file out of Qactus (download file)
  * WIP:
