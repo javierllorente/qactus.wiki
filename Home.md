@@ -1,9 +1,15 @@
 ###TODO
  * New features:
+    * Implement a plasmoid
+    * Enable forwarding SR (Request State Editor)
+    * Manage downloaded xml files (ie: package lists)
     * Implement search in the build log viewer
     * Implement auto refresh in the build log viewer
     * Fix upload of multiple files
     * Implement drag and drop of file out of Qactus (download file)
+    * Refresh project/package list on creation of project/package
+    * Implement watchlist? Can be obtained with GET /person/<userid>
+
  * WIP:
    * Make Qactus a complete OBS client (ie: new features like creating projects/packages and so on)
      * Copy package
@@ -15,16 +21,11 @@
     * if an OBS instance doesn't require authentication (except for sr actions), any username/password will be accepted. When trying to do any sr action, he or she will be prompted for giving the right credentials.
 
   * All versions
-    * Implement a plasmoid
-    * Enable forwarding SR (Request State Editor)
-    * Manage downloaded xml files (ie: package lists)
     * Clean duplicate code 
       * someSelectionModel->selectedIndexes()
       * OBSPackage vs OBSStatus [done]
       * getBuildResults() MainWindow vs RequestStateEditor
     * Fix MainWindow::insertResult()
-    * Refresh project/package list on creation of project/package
-    * Implement watchlist? Can be obtained with GET /person/<userid>
 
 ####Done
 - Improve tray icon (show notifications on creating/branching/copying/deleting)
