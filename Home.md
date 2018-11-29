@@ -1,4 +1,8 @@
 ###TODO
+ *New features:
+    * Implement search in build log viewer
+    * Fix upload of multiple files
+    * Implement drag and drop of file out of Qactus (download file)
  * WIP:
    * Make Qactus a complete OBS client (ie: new features like creating projects/packages and so on)
      * Copy package
