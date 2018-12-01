@@ -1,5 +1,6 @@
 ###TODO
  * New features:
+    * Show outgoing requests, declined requests
     * Implement a plasmoid
     * Enable forwarding SR (Request State Editor)
     * Manage downloaded xml files (ie: package lists)
