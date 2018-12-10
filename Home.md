@@ -1,5 +1,6 @@
 ###TODO
  * New features:
+    * Implement a search tool
     * Show outgoing requests, declined requests
     * Implement a plasmoid
     * Enable forwarding SR (Request State Editor)
