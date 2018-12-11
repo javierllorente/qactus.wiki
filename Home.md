@@ -1,5 +1,6 @@
 ###TODO
  * New features:
+    * Implement properties dialog for project/package
     * Implement a search tool
     * Show outgoing requests, declined requests
     * Implement a plasmoid
