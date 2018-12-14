@@ -6,7 +6,7 @@
     * Implement a plasmoid
     * Enable forwarding SR (Request State Editor). Forward to project from _link
     * Manage downloaded xml files (ie: package lists)
-    * Implement search in the build log viewer
+    * Implement search in the build log viewer [done]
     * Implement auto refresh in the build log viewer
     * Fix upload of multiple files
     * Implement drag and drop of file out of Qactus (download file)
