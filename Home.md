@@ -1,5 +1,6 @@
 ###TODO
  * New features:
+    * Refactor OBSXmlReader
     * Implement submit requesting
     * Implement properties dialog for project/package
     * Implement a search tool
