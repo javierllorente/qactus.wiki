@@ -4,7 +4,7 @@
     * ~~Implement submit requesting~~
     * Implement properties dialog for project/package
     * Implement a search tool
-    * Show outgoing requests, declined requests
+    * ~~Show outgoing requests, declined requests~~
     * Implement a plasmoid
     * Enable forwarding SR (Request State Editor). Forward to project from _link
     * ~~Manage downloaded xml files (ie: package lists)~~
