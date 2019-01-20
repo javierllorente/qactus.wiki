@@ -16,6 +16,7 @@
     * Implement watchlist? Can be obtained with GET /person/<userid>
  * Misc:
     * Create an [AppImage](https://docs.appimage.org/packaging-guide/hosted-services/opensuse-build-service.html)
+    * Build a Debian package
 
  * WIP:
    * Make Qactus a complete OBS client (ie: new features like creating projects/packages and so on)
