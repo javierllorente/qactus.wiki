@@ -13,7 +13,7 @@
     * Fix upload of multiple files
     * Implement drag and drop of file out of Qactus (download file)
     * Refresh project/package list on creation of project/package
-    * Implement watchlist? Can be obtained with GET /person/<userid>
+    * ~~Implement watchlist? Can be obtained with GET /person/<userid>~~
  * Misc:
     * Create an [AppImage](https://docs.appimage.org/packaging-guide/hosted-services/opensuse-build-service.html)
     * Build a Debian package
