@@ -1,5 +1,6 @@
 ###TODO
  * New features:
+    * Open text files on double click
     * ~~Refactor OBSXmlReader (parse lists, include home directories)~~
     * ~~Implement submit requesting~~
     * ~~Implement properties dialog for project/package~~
