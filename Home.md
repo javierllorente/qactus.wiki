@@ -1,5 +1,6 @@
 ###TODO
  * New features:
+    * Keyboard navigation when viewing a SR
     * Open text files on double click
     * ~~Refactor OBSXmlReader (parse lists, include home directories)~~
     * ~~Implement submit requesting~~
